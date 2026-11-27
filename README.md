@@ -16,11 +16,11 @@ Hold **Ctrl+Alt**, then left-click and drag anywhere on a row. Drop it where you
 
 The entire row—including its socket, widget, and links—moves together. The node relays out immediately, placing the reordered rows where you dropped them.
 > [!WARNING]
-> Re-ordering doesnt not work on subgraph in nodes 2.0 but it works inside subgraph.
+> Re-ordering does not work "on subgraph" or from outside subgraph in nodes 2.0 but it works inside subgraph.
 
 ## Settings
 
-In ComfyUI, open **Settings** and search for `prSubgraph`:
+In ComfyUI, open **Settings** and `prSubgraph`:
 
 | Setting | Meaning | Default |
 | --- | --- | --- |
