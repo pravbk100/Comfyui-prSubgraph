@@ -5,13 +5,18 @@ Reorder subgraph inputs and outputs by dragging them up or down.
 ## Inside a subgraph
 
 Drag a slot row (the label, not the socket dot) on the subgraph **input** or **output** node, then drop it where you want it.
+
 ![Inside Subgraph Demo](showcase/inside.gif)
 
 ## On a subgraph node (outside)
 
 Hold **Ctrl+Alt**, then left-click and drag anywhere on a row. Drop it where you want it.
 
+![on Subgraph Demo](showcase/outside.gif)
+
 The entire row—including its socket, widget, and links—moves together. The node relays out immediately, placing the reordered rows where you dropped them.
+> [!WARNING]
+> Re-ordering doesnt not work on subgraph in nodes 2.0 but it works inside subgraph.
 
 ## Settings
 
