@@ -5,7 +5,7 @@ Reorder subgraph inputs and outputs by dragging them up or down.
 ## Inside a subgraph
 
 Drag a slot row (the label, not the socket dot) on the subgraph **input** or **output** node, then drop it where you want it.
-![Inside Subgraph Demo](https://raw.githubusercontent.com/your-username/Comfyui-prSubgraph/main/showcase/inside.gif)
+![Inside Subgraph Demo](showcase/inside.gif)
 
 ## On a subgraph node (outside)
 
