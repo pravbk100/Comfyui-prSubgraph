@@ -4,33 +4,29 @@ Reorder subgraph inputs and outputs by dragging them up or down.
 
 ## Inside a subgraph
 
-Drag a slot row (the label, not the dot) on the subgraph **input** or **output**
-node and drop it where you want it. Dragging the socket dot still creates a
-link, and double-clicking a label still renames it.
+Drag a slot row (the label, not the socket dot) on the subgraph **input** or **output** node, then drop it where you want it.
 
 ## On a subgraph node (outside)
 
-Hold ctrl+alt and left click Drag anywhere on the row – and drop it where you want it.
+Hold **Ctrl+Alt**, then left-click and drag anywhere on a row. Drop it where you want it.
 
-
-The whole row, socket, widget and link set moves together, and the node
-re-lays-out immediately so the rows you moved are where you dropped them.
+The entire row—including its socket, widget, and links—moves together. The node relays out immediately, placing the reordered rows where you dropped them.
 
 ## Settings
 
-ComfyUI settings → search `prSubgraph`:
+In ComfyUI, open **Settings** and search for `prSubgraph`:
 
 | Setting | Meaning | Default |
 | --- | --- | --- |
-| `prSubgraph.dragReorder` | drag slot rows inside a subgraph | on |
-| `prSubgraph.nodeReorder` | drag slot rows on a subgraph node, widget rows included | on |
-| `prSubgraph.rowFeedback` | shade the row while you drag it | on |
+| `prSubgraph.dragReorder` | Drag slot rows inside a subgraph | On |
+| `prSubgraph.nodeReorder` | Drag slot rows on a subgraph node (including widget rows) | On |
+| `prSubgraph.rowFeedback` | Shade the row while dragging | On |
 
 ## Installation
 
-1. Open your ComfyUI `custom_nodes` directory in the terminal:
+1. Open your ComfyUI `custom_nodes` directory in a terminal:
+
    ```bash
    cd ComfyUI/custom_nodes/
-
-   git clone [https://github.com/pravbk100/Comfyui-prSubgraph.git](https://github.com/pravbk100/Comfyui-prSubgraph.git)
-
+   git clone https://github.com/pravbk100/Comfyui-prSubgraph.git
+   ```
