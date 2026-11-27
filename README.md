@@ -10,22 +10,11 @@ link, and double-clicking a label still renames it.
 
 ## On a subgraph node (outside)
 
-Drag anywhere on the row – label or promoted widget such as `seed` or a
-multiline text prompt – and drop it where you want it. The socket dot itself is
-left alone, so dragging from the dot still draws a link.
+Hold ctrl+alt and left click Drag anywhere on the row – and drop it where you want it.
+
 
 The whole row, socket, widget and link set moves together, and the node
 re-lays-out immediately so the rows you moved are where you dropped them.
-
-## What a reorder touches
-
-- the subgraph definition, and every instance of it in the workflow,
-- links inside the subgraph and links between the subgraph node and the rest of
-  the graph, including floating (dangling) links,
-- promoted widget values, which stay attached to their input,
-- one undo entry: `Ctrl+Z` puts the previous order back.
-
-The new order is saved with the workflow.
 
 ## Settings
 
@@ -37,11 +26,11 @@ ComfyUI settings → search `prSubgraph`:
 | `prSubgraph.nodeReorder` | drag slot rows on a subgraph node, widget rows included | on |
 | `prSubgraph.rowFeedback` | shade the row while you drag it | on |
 
-## Troubleshooting
+## Installation
 
-- **You drew a link instead of reordering** – you grabbed the socket dot; grab a
-  few pixels further into the row.
-- **A promoted widget no longer scrubs on drag** – dragging its row reorders it
-  now; click the widget or type the value instead.
+1. Open your ComfyUI `custom_nodes` directory in the terminal:
+   ```bash
+   cd ComfyUI/custom_nodes/
 
-Frontend only; no nodes are added.
+   git clone [https://github.com/pravbk100/Comfyui-prSubgraph.git](https://github.com/pravbk100/Comfyui-prSubgraph.git)
+
