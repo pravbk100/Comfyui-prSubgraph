@@ -5,7 +5,7 @@ Reorder subgraph inputs and outputs by dragging them up or down.
 ## Inside a subgraph
 
 Drag a slot row (the label, not the socket dot) on the subgraph **input** or **output** node, then drop it where you want it.
-![Reordering slots inside a subgraph](./showcase/inside.gif)
+![Inside Subgraph Demo](showcase/inside.gif)
 
 ## On a subgraph node (outside)
 
