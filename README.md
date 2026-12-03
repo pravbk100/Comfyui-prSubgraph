@@ -2,6 +2,11 @@
 
 Reorder subgraph inputs and outputs by dragging them up or down.
 
+## Changelog
+
+### 2026-12-03
+- Bug fixes when re-ordering on the subgraph. Now re-ordering happens only when - Holding ctrl+alt and left click dragging. Just left click dragging works as default comfyui intended.
+
 ## Inside a subgraph
 
 Drag a slot row (the label, not the socket dot) on the subgraph **input** or **output** node, then drop it where you want it.
