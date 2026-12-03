@@ -29,8 +29,8 @@ In ComfyUI, open **Settings** and `prSubgraph`:
 
 | Setting | Meaning | Default |
 | --- | --- | --- |
-| `prSubgraph.dragReorder` | Drag slot rows inside a subgraph | On |
-| `prSubgraph.nodeReorder` | Drag slot rows on a subgraph node (including widget rows) | On |
+| `prSubgraph.dragReorder` | left click Drag slot names inside a subgraph | On |
+| `prSubgraph.nodeReorder` | ctrl+alt + left click Drag slot rows on a subgraph node (including widgets) | On |
 | `prSubgraph.rowFeedback` | Shade the row while dragging | On |
 
 ## Installation
